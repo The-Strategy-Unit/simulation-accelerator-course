@@ -1,24 +1,16 @@
 Task List for participants:
 
-- Complete this weeks reading in the following order:
+- Complete the reading in the following order:
 
-1) Introduction to conceptual modelling []
-2) Simulation building blocks []
-3) Problem Introduction [2 mins] 
+1) Introduction to MAP content [5 mins] 
+2) Simulation building blocks [15 mins]
+3) Introduction to conceptual modelling [20 mins]
 4) Client documents
 	- Email Query [1 min]
 	- Transcript of meeting with MAA.docx [5 mins]
 
 - Task
 
-1) Sketch out a conceptual diagram of the MAA operation. Include the following:
-	- Model purpose statement
-	- Arrival point
-	- Decision point/s
-	- Activities
-	- Resources
-	- Exit Point 
-	- Data required 
-	- Performance indicators (what will you measure? and how does it align with the model purpose?)
+1) Open the task 'Task - Create a conceptual model of MAA' document and follow through the conceptual modelling framework [45 mins].
 	
 	
