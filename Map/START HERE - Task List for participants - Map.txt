@@ -2,8 +2,8 @@ Task List for participants:
 
 - Complete the reading in the following order:
 
-1) Introduction to MAP week [2 mins] 
-2) Simulation building blocks [20 mins]
+1) Introduction to MAP content [5 mins] 
+2) Simulation building blocks [15 mins]
 3) Introduction to conceptual modelling [20 mins]
 4) Client documents
 	- Email Query [1 min]
@@ -11,6 +11,6 @@ Task List for participants:
 
 - Task
 
-1) Open the task 'Task - Create a conceptual model of MAA' document and follow through the conceptual modelling framework.
+1) Open the task 'Task - Create a conceptual model of MAA' document and follow through the conceptual modelling framework [45 mins].
 	
 	
